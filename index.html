@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    .cursor {
+      border-right: 3px solid #00d4ff;
+      animation: blink 0.75s step-end infinite;
+      display: inline-block;
+    }
+
+    @keyframes blink {
+
+      from,
+      to {
+        border-color: transparent;
+      }
+
+      50% {
+        border-color: #00d4ff;
+      }
+    }
+
+    .hero-section {
+      padding: 6rem 5%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 90vh;
+      position: relative;
+    }
+
+    .hero-content {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.6) 0%, rgba(30, 41, 59, 0.6) 100%);
+      padding: 4rem 3rem;
+      border-radius: 20px;
+      max-width: 1000px;
+      box-shadow: 0 0 60px rgba(0, 212, 255, 0.15);
+      border: 1px solid rgba(0, 212, 255, 0.2);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .hero-content h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(3rem, 6vw, 4.5rem);
+      margin: 0 0 0.5rem 0;
+      color: #f8fafc;
+      font-weight: 900;
+      line-height: 1.1;
+      text-shadow: 0 0 30px rgba(0, 212, 255, 0.2);
+    }
+
+    .hero-content h1 .highlight {
+      color: #00d4ff;
+      text-shadow: 0 0 20px rgba(0, 212, 255, 0.8);
+    }
+
+    .hero-content h2 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin: 1.5rem 0 2rem 0;
+      color: #cbd5e1;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+    }
+
+    .typing {
+      color: #00d4ff;
+      text-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+    }
+
+    .bio-paragraph {
+      font-size: 1.1rem;
+      line-height: 1.9;
+      margin: 2rem 0;
+      color: #cbd5e1;
+      padding: 1.5rem 0;
+      border-top: 2px solid rgba(0, 212, 255, 0.2);
+      border-bottom: 2px solid rgba(0, 212, 255, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      color: #ffffff;
+      margin: 2.5rem 0;
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.2rem;
+      border-radius: 12px;
+      background: rgba(0, 212, 255, 0.05);
+      border-left: 4px solid #00d4ff;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .skill-item:hover {
+      transform: translateX(12px);
+      background: rgba(0, 212, 255, 0.12);
+      box-shadow: 0 8px 25px rgba(0, 212, 255, 0.2);
+    }
+
+    .skill-icon {
+      font-size: 1.8rem;
+      color: #00d4ff;
+      flex-shrink: 0;
+    }
+
+    .skill-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .skill-text b {
+      color: #f8fafc;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .button-container {
+      margin-top: 2.5rem;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .button-container .red-outline-button {
+      flex: 1;
+      min-width: 150px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .hero-section {
+        padding: 3rem 3%;
+        min-height: auto;
+      }
+
+      .hero-content {
+        padding: 2.5rem 1.5rem;
+      }
+
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+
+      .hero-content h2 {
+        font-size: 1.5rem;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .button-container {
+        flex-direction: column;
+      }
+
+      .button-container .red-outline-button {
+        width: 100%;
+      }
+
+      .bio-paragraph {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <video autoplay muted loop playinline class="back-video">
+    <source src="vid.mp4" type="video/mp4">
+  </video>
+  <header>
+    <h1>Srestha</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="services.html">Services</a>
+      <a href="skills.html">Skills</a>
+      <a href="education.html">Education</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1>Hi, I am <span class="highlight">Srestha</span></h1>
+      <h2>A <span class="typing"><span class="tst"></span><span class="cursor">&nbsp;</span></span></h2>
+
+      <p class="bio-paragraph">
+        I am a full-stack developer operating at the intersection of logic and creativity. I specialize in engineering
+        high-performance digital environments with intuitive user experiences.
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill-item">
+          <span class="skill-icon">📁</span>
+          <div class="skill-text">
+            <b>Full-Stack Development</b>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-icon">🎬</span>
+          <div class="skill-text">
+            <b>Creative Post-Production</b>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-icon">🌐</span>
+          <div class="skill-text">
+            <b>Web Infrastructure</b>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-icon">⚡</span>
+          <div class="skill-text">
+            <b>UX Performance</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="button-container">
+        <a href="contact.html" style="text-decoration: none;">
+          <button class="red-outline-button">Hire Me</button>
+        </a>
+        <a href="experience.html" style="text-decoration: none;">
+          <button class="red-outline-button">My Works</button>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const typedTextSpan = document.querySelector(".tst");
+      const phrases = ["Web Developer.", "Web Designer.", "YouTuber.", "Video Editor."];
+      const typingSpeed = 100;
+      const deletingSpeed = 50;
+      const delayBetweenPhrases = 1500;
+      let phraseIndex = 0;
+      let characterIndex = 0;
+      let isDeleting = false;
+
+      function type() {
+        const currentPhrase = phrases[phraseIndex];
+
+        if (!isDeleting && characterIndex < currentPhrase.length) {
+          typedTextSpan.textContent += currentPhrase.charAt(characterIndex);
+          characterIndex++;
+          setTimeout(type, typingSpeed);
+        } else if (isDeleting && characterIndex > 0) {
+          typedTextSpan.textContent = currentPhrase.substring(0, characterIndex - 1);
+          characterIndex--;
+          setTimeout(type, deletingSpeed);
+        } else if (characterIndex === currentPhrase.length && !isDeleting) {
+          isDeleting = true;
+          setTimeout(type, delayBetweenPhrases);
+        } else if (characterIndex === 0 && isDeleting) {
+          isDeleting = false;
+          phraseIndex = (phraseIndex + 1) % phrases.length;
+          setTimeout(type, typingSpeed);
+        }
+      }
+      type();
+    });
+  </script>
+</body>
+
+</html>

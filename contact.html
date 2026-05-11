@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+    section {
+        padding: 5rem 5%;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .section-header {
+        margin-bottom: 4rem;
+        border-left: 5px solid #00d4ff;
+        padding-left: 2rem;
+        animation: slideInLeft 0.6s ease-out;
+    }
+
+    @keyframes slideInLeft {
+        from { opacity: 0; transform: translateX(-50px); }
+        to { opacity: 1; transform: translateX(0); }
+    }
+
+    .section-header h1 {
+        color: #ffffff;
+        font-size: clamp(2.5rem, 5vw, 3.5rem);
+        margin: 0;
+        font-weight: 900;
+        text-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .section-header span {
+        color: #341cad;
+    }
+
+    /* NORMAL CONTAINER (NO GLASS HERE) */
+    .contact-container {
+        padding: 3rem;
+        border-radius: 15px;
+        max-width: 800px;
+        border: 1px solid rgba(0, 212, 255, 0.15);
+        box-shadow: 0 8px 30px rgba(0, 212, 255, 0.08);
+        animation: fadeInUp 0.6s ease-out;
+    }
+
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .contact-container h2 {
+        color: #ffffff;
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        font-weight: 700;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* ✅ GLASS ONLY ON TEXT BOX */
+    .contact-description {
+        font-size: 1.05rem;
+        color: #cbd5e1;
+        margin-bottom: 2.5rem;
+        line-height: 1.9;
+
+        padding: 1.5rem;
+        border-radius: 12px;
+
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+
+        border: 1px solid rgba(0, 212, 255, 0.2);
+        box-shadow: 0 0 30px rgba(0, 212, 255, 0.15);
+    }
+
+    .social-buttons {
+        display: flex;
+        gap: 1.25rem;
+        flex-wrap: wrap;
+        margin-bottom: 2.5rem;
+    }
+
+    .social-btn {
+        background: linear-gradient(135deg, rgba(0, 212, 255, 0.1) 0%, rgba(52, 28, 173, 0.1) 100%);
+        color: white;
+        border: 2px solid #00d4ff;
+        padding: 1rem 1.75rem;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        text-decoration: none;
+        font-size: 0.95rem;
+        letter-spacing: 1px;
+        font-family: 'Poppins', sans-serif;
+        text-transform: uppercase;
+    }
+
+    .social-btn:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 35px rgba(0, 212, 255, 0.3);
+    }
+
+    .github:hover {
+        background-color: rgba(255, 255, 255, 0.15);
+        border-color: #ffffff;
+        box-shadow: 0 12px 35px rgba(255, 255, 255, 0.25);
+    }
+
+    .linkedin:hover {
+        background-color: rgba(0, 119, 181, 0.25);
+        border-color: #0077b5;
+        box-shadow: 0 12px 35px rgba(0, 119, 181, 0.35);
+    }
+
+    .instagram:hover {
+        background: linear-gradient(45deg,
+            rgba(240, 148, 51, 0.25),
+            rgba(230, 104, 60, 0.25),
+            rgba(220, 39, 67, 0.25));
+        border-color: #f09433;
+        box-shadow: 0 12px 35px rgba(240, 148, 51, 0.3);
+    }
+
+    .email-section {
+        margin-top: 2.5rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(0, 212, 255, 0.2);
+    }
+
+    .email-label {
+        color: #00d4ff;
+        font-weight: 700;
+        display: block;
+        margin-bottom: 0.75rem;
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+    .email-link {
+        color: #f8fafc;
+        text-decoration: none;
+        font-size: 1.1rem;
+        opacity: 0.85;
+        transition: all 0.3s ease;
+        display: inline-block;
+    }
+
+    .email-link:hover {
+        color: #00d4ff;
+        text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        opacity: 1;
+    }
+</style>
+</head>
+
+<body>
+
+    <video autoplay muted loop playsinline class="back-video">
+        <source src="vid.mp4" type="video/mp4">
+    </video>
+
+    <header>
+        <h1>Srestha</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="experience.html">Experience</a>
+            <a href="services.html">Services</a>
+            <a href="skills.html">Skills</a>
+            <a href="education.html">Education</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+
+        <div class="section-header">
+            <h1>GET IN <span>TOUCH</span></h1>
+        </div>
+
+        <div class="contact-container">
+
+            <h2>Let's Connect</h2>
+
+            <p class="contact-description">
+                Reach out via email or follow my journey on social media.
+                I'm always open to new opportunities and interesting conversations!
+            </p>
+
+            <div class="social-buttons">
+                <a href="https://github.com/thalaforareasoncodes" class="social-btn github">
+                    <i class="fab fa-github"></i> GITHUB
+                </a>
+
+                <a href="#" class="social-btn linkedin">
+                    <i class="fab fa-linkedin"></i> LINKEDIN
+                </a>
+
+                <a href="https://www.instagram.com/skill_god_srestha/" class="social-btn instagram">
+                    <i class="fab fa-instagram"></i> INSTAGRAM
+                </a>
+            </div>
+
+            <div class="email-section">
+                <span class="email-label">📧 EMAIL ME AT:</span>
+                <a href="mailto:astronautgamer2013@gmail.com" class="email-link">
+                    astronautgamer2013@gmail.com
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video autoplay muted loop play-inline class="back-video">
+     <source src="vid.mp4" type="video/mp4">
+  </video>
+  <header>
+    <h1>Srestha</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="services.html">Services</a>
+      <a href="skills.html">Skills</a>
+      <a href="education.html">Education</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section style="
+    padding: 80px 10%; 
+    min-height: 100vh; 
+    background: rgba(255, 255, 255, 0.15); /* This is your white tint */
+    backdrop-filter: blur(10px);          /* Blurs the video slightly for better readability */
+    -webkit-backdrop-filter: blur(10px);   /* Safari support */
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center;
+">
+    
+    <!-- Heading with Royal Blue Accent -->
+    <h1 style="color: #ffffff; font-size: 55px; margin-bottom: 50px; border-left: 10px solid #341cad; padding-left: 25px; text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);">
+        WHAT I <span style="color: #341cad;">OFFER?</span>
+    </h1>
+
+    <!-- Services Grid -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+        
+        <!-- Web Development Card -->
+        <div style="background: rgba(5, 22, 80, 0.8); border: 2px solid #341cad; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: 0.4s;" 
+             onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px #341cad';" 
+             onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.3)';">
+            <div style="font-size: 45px; margin-bottom: 20px;">💻</div>
+            <h2 style="color: #341cad; font-size: 26px; text-transform: uppercase; letter-spacing: 2px;">Web Development</h2>
+            <p style="color: #ffffff; line-height: 1.8; font-size: 1.1rem;">
+                Engineering high-performance, scalable websites. I focus on clean code architecture and seamless API integration.
+            </p>
+        </div>
+
+        <!-- Web Designing Card -->
+        <div style="background: rgba(5, 22, 80, 0.8); border: 2px solid #341cad; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: 0.4s;" 
+             onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px #341cad';" 
+             onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.3)';">
+            <div style="font-size: 45px; margin-bottom: 20px;">🎨</div>
+            <h2 style="color: #341cad; font-size: 26px; text-transform: uppercase; letter-spacing: 2px;">Web Designing</h2>
+            <p style="color: #ffffff; line-height: 1.8; font-size: 1.1rem;">
+                Crafting immersive UI/UX experiences. I transform ideas into pixel-perfect, responsive layouts for all devices.
+            </p>
+        </div>
+
+        <!-- Video Editing Card -->
+        <div style="background: rgba(5, 22, 80, 0.8); border: 2px solid #341cad; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: 0.4s;" 
+             onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px #341cad';" 
+             onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.3)';">
+            <div style="font-size: 45px; margin-bottom: 20px;">🎬</div>
+            <h2 style="color: #341cad; font-size: 26px; text-transform: uppercase; letter-spacing: 2px;">Video Editing</h2>
+            <p style="color: #ffffff; line-height: 1.8; font-size: 1.1rem;">
+                Professional post-production and storytelling. I specialize in dynamic pacing and high-impact motion graphics.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+</html>
